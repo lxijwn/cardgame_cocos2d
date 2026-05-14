@@ -1,0 +1,11 @@
+E:\learning\githubwork\test\Classes\AppDelegate.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\AppDelegate.obj
+E:\learning\githubwork\test\Classes\configs\loaders\LevelConfigLoader.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\LevelConfigLoader.obj
+E:\learning\githubwork\test\Classes\Controllers\GameController.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\GameController.obj
+E:\learning\githubwork\test\Classes\HelloWorldScene.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\HelloWorldScene.obj
+E:\learning\githubwork\test\Classes\managers\UndoManager.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\UndoManager.obj
+E:\learning\githubwork\test\Classes\models\CardModel.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\CardModel.obj
+E:\learning\githubwork\test\Classes\models\GameModel.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\GameModel.obj
+E:\learning\githubwork\test\Classes\models\UndoModel.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\UndoModel.obj
+E:\learning\githubwork\test\Classes\views\CardView.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\CardView.obj
+E:\learning\githubwork\test\Classes\views\GameView.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\GameView.obj
+E:\learning\githubwork\test\proj.win32\main.cpp;E:\learning\githubwork\test\proj.win32\Debug.win32\main.obj

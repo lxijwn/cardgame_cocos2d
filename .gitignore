@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.suo
+*.user
+
+# Build outputs
+Debug/
+Release/
+*.obj
+*.pdb
+*.exe
+*.dll
+
+# Cocos2d build
+cocos2d/build/
+cocos2d/cocos/2d/Debug.win32/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android
+*.apk
+*.ap_
+
+# Xcode
+*.xcworkspace
+*.xcodeproj/project.xcworkspace
